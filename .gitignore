@@ -1,0 +1,22 @@
+model/
+__pycache__/
+out
+website/
+docs-minimind/
+
+images/         # 里面的图片如果只是实验结果，也建议忽略
+.DS_Store       # Mac 系统的自动生成文件，没必要
+
+# 忽略所有数据集文件夹
+dataset/
+data/
+
+# 忽略所有大模型权重文件
+*.pth
+*.bin
+*.ckpt
+*.onnx
+
+# 忽略训练输出的日志和结果
+outputs/
+logs/
